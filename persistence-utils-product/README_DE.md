@@ -105,11 +105,12 @@ aufgeführten Änderungen**:exclamation::exclamation:
   sein Datentyp wurde geändert in `Instant`
 - Attribut `ToggleableEntity`s **isEnabled** wurde umbenannt in **enabled** und
   sein Datentyp wurde geändert in `boolean`
-- `AuditableEntity` und `ToggleableEntity` werden nun von `abgeleitet.
-  VersionableEntity` anstelle von `GenericIdEntity`
+- `AuditableEntity` und `ToggleableEntity` werden nun von
+  `abgeleitet. VersionableEntity` anstelle von `GenericIdEntity`
 - `` Um eine Version der geänderten Entitäten mit einer vordefinierten
-  Zeichenfolge „ `“ bereitzustellen, wurden die neuen Entitäten „ `“, „` “,
-  „AuditableIdEntity“, „ “ und „ `“ sowie die entsprechenden DAOs eingeführt.
+  Zeichenfolge „ `“ bereitzustellen, wurden die neuen Entitäten „ `“,
+  „` “, „AuditableIdEntity“, „ “ und „ `“ sowie die entsprechenden DAOs
+  eingeführt.
 
 *Empfehlungen*
 - Benennen Sie die Spalte „expiry” in „ **expiry” um,**, es sei denn, Sie haben
@@ -259,8 +260,8 @@ achten Sie darauf, die Einstellungen „ `“, „hibernate.hbm2ddl.auto“, „
 
 ## Abteilungen
 Listen Sie Abteilungen auf, bearbeiten und löschen Sie sie. Das Löschen einer
-Abteilung erfolgt auf logischer Ebene unter Verwendung der Funktionen von „ `”
-und „AuditableEntity”`.
+Abteilung erfolgt auf logischer Ebene unter Verwendung der Funktionen von „
+`” und „AuditableEntity”`.
 
 ![Department Search UI](images/DepartmentSearch.png
 "Abteilungssuche-Benutzeroberfläche")
